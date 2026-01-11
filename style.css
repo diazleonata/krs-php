@@ -1,0 +1,33 @@
+body { font-family: 'Segoe UI', sans-serif; background-color: #e3f2fd; margin: 0; padding: 0; }
+
+/* Navbar */
+.navbar {
+    background-color: #1565c0; padding: 0 30px; height: 60px;
+    display: flex; justify-content: space-between; align-items: center; color: white;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+.menu-item {
+    color: white; text-decoration: none; padding: 18px 15px; font-weight: bold;
+    display: inline-block; transition: 0.3s;
+}
+.menu-item:hover, .active { background-color: #0d47a1; border-bottom: 4px solid #90caf9; }
+
+/* Layout */
+.container { width: 900px; margin: 30px auto; }
+.card { background: white; padding: 25px; border-radius: 8px; margin-bottom: 20px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); border: 1px solid #ddd; }
+
+/* Login */
+.bg-login { background: linear-gradient(135deg, #1e88e5, #42a5f5); height: 100vh; display: flex; justify-content: center; align-items: center; }
+.login-box { background: white; width: 400px; padding: 30px; border-radius: 10px; text-align: center; box-shadow: 0 10px 25px rgba(0,0,0,0.3); }
+
+/* Table & Form */
+table { width: 100%; border-collapse: collapse; }
+th { background-color: #1565c0; color: white; padding: 12px; text-align: left; }
+td { border-bottom: 1px solid #eee; padding: 10px; }
+.input-form { width: 100%; padding: 10px; margin-bottom: 10px; border: 1px solid #ccc; border-radius: 5px; box-sizing: border-box; }
+
+/* Buttons */
+.btn { padding: 10px 15px; text-decoration: none; color: white; border-radius: 5px; border: none; cursor: pointer; font-weight: bold; }
+.btn-blue { background-color: #1565c0; width: 100%; }
+.btn-red { background-color: #d32f2f; }
+.btn-purple { background-color: #7b1fa2; }
